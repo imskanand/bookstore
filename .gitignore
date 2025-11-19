@@ -1,0 +1,232 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+build/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+coverage.out
+coverage.html
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Compiled Object files
+*.o
+*.a
+
+# Profiling data
+*.prof
+cpu.prof
+mem.prof
+*.pprof
+
+# Air - Live reload for Go
+tmp/
+.air.toml.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+pgdata/
+postgres_data/
+
+# Logs
+*.log
+logs/
+log/
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+
+# Docker
+docker-compose.override.yml
+
+# Node modules (if frontend is added)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+*.tar.gz
+*.zip
+*.rar
+
+# IDE specific
+.vscode-test/
+*.code-workspace
+
+# Go sum backup
+go.sum.backup
+
+# Test cache
+testdata/
+
+# Documentation
+docs/.build/
+
+# Certificates and keys (should never be in repo)
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Configuration backups
+*.conf.backup
+*.yaml.backup
+*.yml.backup
+
+# Migrations backup
+migrations/*.backup
+
+# Local development tools
+.tool-versions
+
+# macOS specific
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows specific
+$RECYCLE.BIN/
+
+# Linux specific
+.directory
+.Trash-*
+
+# JetBrains IDEs
+.idea/
+*.iws
+out/
+
+# Visual Studio Code
+.history/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Tags
+TAGS
+tags
+.tags
+.tags1
+
+# ctags
+.ctags
+
+# Protocol Buffers
+*.pb.go
+
+# Wire generated code
+wire_gen.go
+
+# Mock files (if using mockgen)
+*_mock.go
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# Helm
+*.tgz
+charts/
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraformrc
+terraform.rc
+
+# Ansible
+*.retry
+
+# CI/CD
+.gitlab-ci-local/
+
+# Performance testing results
+*.ab
+*.siege
+
+# Load testing
+k6-results/
+
+# Monitoring
+prometheus_data/
+grafana_data/
+
+# Redis
+dump.rdb
+appendonly.aof
+redis_data/
+
+# Local testing
+local/
+
+# internal docs
+docs
